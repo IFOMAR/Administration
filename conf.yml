@@ -1,0 +1,37 @@
+info:
+  name: "Night"
+  identifier: "nightadmin"
+  description: "A dark theme for your admin panel!"
+  flags: ""
+  version: "1.0"
+  target: "beta-2024-08"
+  author: "Joshua Gunter"
+  icon: ""
+  website: ""
+
+admin:
+  view: "view.blade.php"
+  controller: ""
+  css: "admin.css"
+  wrapper: ""
+
+dashboard:
+  css: ""
+  wrapper: ""
+  components: ""
+
+data:
+  directory: ""
+  public: ""
+  console: ""
+
+requests:
+  views: ""
+  controllers: ""
+  routers:
+    application: ""
+    client: ""
+    web: ""
+
+database:
+  migrations: ""
